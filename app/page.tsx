@@ -11,7 +11,7 @@ export default function Home() {
       <p style={{ color: "#64748b", margin: 0 }}>Dynamic page · rendered on every request</p>
       <h1 style={{ fontSize: 40, margin: "8px 0 32px" }}>Hello, I’m {MY_NAME} 👋</h1>
 
-      {/* Everything inside Suspense is built fresh for each request */}
+      {/* Everything inside Suspense is built fresh for each request  */}
       <Suspense fallback={<p>Loading…</p>}>
         <RequestInfo />
       </Suspense>
